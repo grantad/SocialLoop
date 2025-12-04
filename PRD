@@ -1,0 +1,2366 @@
+# Product Requirements Document (PRD)
+## SocialLoop - AI-Powered Caregiver Support Platform
+
+---
+
+## 1. Executive Summary
+
+**Product Vision:**
+SocialLoop is a social companion app that connects overwhelmed family caregivers with AI-matched peer support groups and personalized emotional companions, reducing caregiver isolation by 40% while providing 24/7 tailored emotional support for the 54 million Americans in the Sandwich Generation.
+
+**Strategic Alignment:**
+- **Business Objectives:** Generate $1M-$10M ARR through individual subscriptions ($9-19/month) and enterprise wellness packages ($5/employee/month)
+- **User Problems:** Addresses crushing isolation, emotional exhaustion, and lack of specialized support for family caregivers managing aging parents
+- **Market Opportunity:** $1.7B AI companion market by 2032, serving 53 million unpaid family caregivers with 14.3% CAGR in digital mental health
+- **Competitive Advantage:** First-mover advantage in caregiver-specific AI emotional support with integrated peer matching and situation-aware AI companions
+
+**Resource Requirements:**
+- **Development Effort:** 6-month MVP timeline
+- **Timeline & Milestones:** 
+  - Month 1-2: Core matching algorithm and user profiles
+  - Month 3-4: AI companion integration and peer groups
+  - Month 5-6: Beta testing and refinement
+- **Team:** AI Developer, Community Manager, Marketing Specialist, Full-stack Engineer, UX Designer
+- **Budget:** $400,000 - $600,000 for initial launch
+
+---
+
+## 2. Problem Statement & Opportunity
+
+**Problem Definition:**
+Family caregivers face severe social isolation, burnout, and emotional exhaustion while managing aging parents' complex needs. Current support systems lack personalization, 24/7 availability, and caregiver-specific understanding of challenges like dementia care, medication management, and mobility issues.
+
+**Pain Points (Score: 9/10 - Severe):**
+- **Daily stress and burnout** (Frequency: 9/10) - Relentless caregiving duties without breaks
+- **Social isolation and loneliness** (Intensity: 8/10) - Complete lack of peer understanding
+- **Lack of tailored support** - Generic mental health solutions don't address caregiving-specific challenges
+- **Integration challenges** - Fragmented resources across multiple platforms
+
+**Evidence:**
+- Reddit r/CaregiverSupport (34K+ members) shows daily posts about exhaustion and isolation
+- AARP Family Caregivers Facebook group (74K+ members) demonstrates high engagement seeking emotional support
+- Dementia Careblazers YouTube (500K subscribers) indicates strong demand for caregiving strategies
+- Search volume for "in-home caregiving" grew 6,698% from 2022-2025
+
+**Opportunity Analysis:**
+- **Market Size:** 53 million unpaid family caregivers in the US, 54 million in Sandwich Generation
+- **Growth Potential:** AI companion market growing from $856M (2025) to $1.7B (2032)
+- **Revenue Opportunity:** $1M-$10M ARR potential in underserved caregiver segment
+- **Competitive Gap:** No existing platform combines AI emotional support with caregiver-specific peer matching
+
+**Success Criteria:**
+
+*Primary Metrics:*
+- 10,000 active users within 18 months
+- 40% reduction in loneliness scores (validated surveys)
+- <5% monthly churn rate
+- 20% conversion from trial to paid subscription
+
+*Secondary Metrics:*
+- 80%+ AI companion engagement (3+ interactions/week)
+- Average peer group size of 6-8 members
+- 4.5+ star app rating
+- 3 corporate wellness program integrations
+
+*Business Outcomes:*
+- $500K ARR by end of Year 1
+- <$50 customer acquisition cost (CAC)
+- Net Promoter Score (NPS) >50
+
+---
+
+## 3. User Requirements & Stories
+
+**Primary User Personas:**
+
+### Persona 1: "Sandwich Sarah" - The Overwhelmed Professional
+- **Demographics:** 45-55 years old, working full-time, caring for parent(s) with dementia while raising teenagers
+- **Goals:** Find emotional support, learn practical caregiving strategies, reduce feelings of isolation
+- **Current Workflow:** Googles caregiving tips at 2am, reads Reddit posts but doesn't engage, feels guilty asking friends for help
+- **Pain Points:** No time for support groups, feels completely alone, doesn't know if her feelings are "normal"
+- **Success Criteria:** Feels understood by peers, has 24/7 access to emotional support, learns actionable caregiving tips
+
+### Persona 2: "Distance Dan" - The Remote Caregiver
+- **Demographics:** 35-50 years old, lives 500+ miles from aging parent, coordinates care remotely
+- **Goals:** Manage care coordination stress, connect with others in similar situations, get crisis intervention guidance
+- **Current Workflow:** Makes daily check-in calls, manages multiple healthcare providers, struggles with guilt and anxiety
+- **Pain Points:** Geographic isolation from parent and local caregiver communities, high anxiety, decision paralysis
+- **Success Criteria:** Access to peer support regardless of location, AI companion for late-night anxiety, practical coordination tips
+
+### Persona 3: "First-Time Frank" - The New Caregiver
+- **Demographics:** 30-45 years old, recently thrust into caregiving role after parent's health event
+- **Goals:** Learn caregiving basics quickly, understand what to expect, find emotional support during crisis
+- **Current Workflow:** Overwhelmed by medical terminology, unsure how to navigate system, feels lost and scared
+- **Pain Points:** Steep learning curve, emotional shock, no idea what questions to ask
+- **Success Criteria:** Structured onboarding to caregiving, matched with experienced peers, AI companion guides through basics
+
+**User Journey Mapping:**
+
+*Current State (Pain Journey):*
+1. **Crisis Moment:** Parent has health event or diagnosis
+2. **Information Overload:** Googles frantically, finds generic advice, feels more confused
+3. **Isolation Deepens:** Friends don't understand, family dynamics create tension
+4. **Burnout Cycle:** Daily stress builds, no outlets for emotions, considers giving up job
+5. **Failed Solutions:** Tries traditional support groups (timing doesn't work), therapy (too expensive/not specialized)
+
+*Future State (SocialLoop Journey):*
+1. **Discovery:** Finds SocialLoop through caregiver Facebook group or healthcare provider recommendation
+2. **Onboarding:** Takes Caregiver Needs Assessment Quiz (5 min), gets personalized insights
+3. **Matching:** AI matches with 3-5 peers facing similar challenges (e.g., dementia care + working full-time)
+4. **First Connection:** Virtual meet-up with peer group, immediate sense of "someone gets it"
+5. **AI Companion Introduction:** Meets personalized AI companion that understands their specific situation
+6. **Daily Support:** Morning check-ins with AI, weekly peer group calls, crisis support when needed
+7. **Community Growth:** Pays for premium membership, invites friend in similar situation, becomes community advocate
+
+**Core User Stories:**
+
+### Epic 1: User Onboarding & Matching
+
+**Story 1.1:** Initial Assessment
+- **As a** new caregiver
+- **I want** to complete a personalized needs assessment
+- **So that** the platform understands my specific caregiving situation and emotional needs
+
+**Acceptance Criteria:**
+- Assessment takes <10 minutes to complete
+- Covers caregiving situation (condition type, living arrangement, duration)
+- Assesses emotional state (isolation level, stress, support needs)
+- Includes personality/communication preferences
+- Provides immediate personalized insights upon completion
+- Results stored securely and used for matching algorithm
+
+**Story 1.2:** Peer Group Matching
+- **As a** overwhelmed caregiver
+- **I want** to be matched with 3-5 peers facing similar challenges
+- **So that** I can connect with people who truly understand my situation
+
+**Acceptance Criteria:**
+- Matching algorithm considers caregiving situation similarity (80% weight), personality fit (20% weight)
+- Groups have 4-8 members maximum
+- Users can see peer profiles (first name, caregiving situation summary, interests)
+- Can request new match if group isn't a fit (once per month)
+- Matched within 48 hours of completing assessment
+- Receive notification when match is ready
+
+### Epic 2: AI Companion Experience
+
+**Story 2.1:** AI Companion Introduction
+- **As a** caregiver using SocialLoop
+- **I want** a personalized AI companion that understands my caregiving journey
+- **So that** I have 24/7 emotional support tailored to my specific needs
+
+**Acceptance Criteria:**
+- AI companion introduces itself with personalized greeting using user's name and caregiving situation
+- Companion has distinct personality aligned with user preferences (warm/empathetic vs. practical/solution-focused)
+- First conversation establishes communication preferences and boundaries
+- AI demonstrates understanding of specific caregiving challenge (e.g., dementia behaviors, mobility issues)
+- Available via text chat 24/7 with <2 second response time
+- Remembers previous conversations and references them naturally
+
+**Story 2.2:** Daily Check-ins & Crisis Support
+- **As a** stressed caregiver
+- **I want** my AI companion to proactively check in and provide immediate crisis support
+- **So that** I never feel completely alone in difficult moments
+
+**Acceptance Criteria:**
+- Optional daily check-in at user's preferred time
+- AI detects stress/crisis language and shifts to supportive mode
+- Provides practical coping strategies specific to caregiving stress
+- Can escalate to human crisis resources if needed (suicide prevention, abuse hotlines)
+- Tracks emotional patterns and suggests professional help when appropriate
+- Celebrates small wins and progress
+
+### Epic 3: Peer Community Features
+
+**Story 3.1:** Virtual Peer Meet-ups
+- **As a** member of a peer support group
+- **I want** to participate in scheduled virtual meet-ups with my matched peers
+- **So that** I can build genuine connections and share experiences
+
+**Acceptance Criteria:**
+- Groups schedule weekly 60-minute video calls at mutually convenient times
+- Platform provides structured discussion prompts/topics
+- Members can share wins, challenges, and request specific advice
+- Recording available for members who miss live session
+- Chat thread continues between meetings
+- Option for smaller 1-on-1 peer connections
+
+**Story 3.2:** Asynchronous Community Support
+- **As a** busy caregiver
+- **I want** to connect with my peer group asynchronously
+- **So that** I can get support even when I can't attend live meetings
+
+**Acceptance Criteria:**
+- Private group chat accessible 24/7
+- Can post updates, questions, or vent frustrations
+- Other members receive notifications (customizable)
+- AI companion can provide interim support while waiting for peer responses
+- Can share resources (articles, local services, strategies)
+- Moderation tools to maintain supportive environment
+
+### Epic 4: Self-Care & Resources
+
+**Story 4.1:** Personalized Self-Care Plans
+- **As a** burned-out caregiver
+- **I want** personalized self-care recommendations
+- **So that** I can maintain my own wellbeing while caregiving
+
+**Acceptance Criteria:**
+- Monthly self-care plan based on user's situation and available time
+- Includes micro-breaks (5 min), short breaks (30 min), and longer activities
+- Wellness challenges tailored to caregiver constraints
+- Progress tracking with gentle accountability
+- Integration with AI companion for reminders and encouragement
+- Library of caregiver-specific self-care content
+
+**Story 4.2:** Caregiving Resource Library
+- **As a** new caregiver
+- **I want** access to curated caregiving resources and strategies
+- **So that** I can learn best practices for my specific situation
+
+**Acceptance Criteria:**
+- Resources organized by condition type, caregiving task, and difficulty level
+- Peer-contributed tips and strategies
+- Professional articles vetted for accuracy
+- Video tutorials for common caregiving tasks
+- Local resource directories (respite care, support services)
+- Searchable and bookmarkable content
+
+### Epic 5: Premium Features
+
+**Story 5.1:** Advanced AI Capabilities
+- **As a** premium subscriber
+- **I want** access to advanced AI features
+- **So that** I can get deeper support and insights
+
+**Acceptance Criteria:**
+- AI can analyze caregiving patterns and suggest optimizations
+- Voice call option with AI companion
+- AI-generated weekly caregiving insights report
+- Integration with calendar for medication reminders
+- Ability to upload photos/documents for AI to analyze and provide context-aware advice
+
+---
+
+## 4. Functional Requirements
+
+**Core Features (Must Have - MVP):**
+
+### F1: User Profile & Assessment System
+**Description:** Comprehensive user onboarding that captures caregiving situation, emotional state, and personality for matching algorithm
+
+**User Workflow:**
+1. User signs up with email/Google/Apple
+2. Completes 5-minute Caregiver Needs Assessment Quiz
+3. Receives personalized insights and caregiving situation summary
+4. Profile includes: caregiving details, emotional needs, communication preferences, interests
+
+**Input/Output Specifications:**
+- **Input:** Structured questionnaire responses (multiple choice, scales, short text)
+- **Output:** Caregiving profile, matching parameters, personalized insights report
+- **Data Validation:** Required fields enforced, logical consistency checks (e.g., caregiving duration)
+
+**Business Logic:**
+- Quiz scoring algorithm calculates stress level (1-10 scale)
+- Categorizes caregiving situation (e.g., "dementia care + working full-time")
+- Identifies primary emotional needs (validation, practical advice, venting space)
+- Personality assessment determines communication style preferences
+
+### F2: AI-Powered Peer Matching Algorithm
+**Description:** Intelligent matching system that pairs caregivers into support groups based on situation similarity and personality compatibility
+
+**User Workflow:**
+1. System analyzes completed user profiles in matching pool
+2. Algorithm identifies 3-5 optimal matches based on weighted criteria
+3. Forms peer group of 4-8 members
+4. Sends match notifications with peer profiles
+5. Facilitates first group introduction
+
+**Matching Criteria (Weighted):**
+- Caregiving condition type: 30%
+- Living arrangement (co-resident vs. distance): 20%
+- Work situation (working vs. not): 15%
+- Caregiving duration: 10%
+- Age range: 10%
+- Communication style: 15%
+
+**Business Logic:**
+- Minimum 3 matching dimensions must align for group formation
+- Maximum group size of 8 to maintain intimacy
+- Re-matching available after 30 days if group isn't working
+- Algorithm learns from successful group interactions
+
+### F3: AI Companion Chat System
+**Description:** 24/7 conversational AI companion with caregiver-specific training, emotional intelligence, and personalized memory
+
+**User Workflow:**
+1. AI companion introduces itself after user completes profile
+2. User can initiate chat anytime via app interface
+3. AI responds contextually with <2 second latency
+4. Conversation history maintained and referenced
+5. AI proactively checks in based on user preferences
+
+**Input/Output Specifications:**
+- **Input:** Text messages from user
+- **Output:** Empathetic, contextual responses (50-200 words typical)
+- **Features:** Crisis detection, emotion recognition, resource recommendations
+
+**Business Logic:**
+- AI trained on successful caregiver support strategies
+- Detects stress/crisis keywords and adjusts response tone
+- Maintains conversation memory (last 30 days accessible, full history retained)
+- Escalation to crisis resources if self-harm/abuse detected
+- Learns user preferences over time (formal vs. casual, brief vs. detailed)
+
+### F4: Peer Group Video Meetings
+**Description:** Scheduled virtual meet-ups with video/audio capabilities and structured discussion facilitation
+
+**User Workflow:**
+1. Group schedules weekly 60-minute meeting (Doodle-style availability)
+2. Members receive calendar invite and reminders (24hr, 1hr before)
+3. Join via in-app video interface
+4. Facilitator role rotates among members
+5. AI provides optional discussion prompts
+6. Recording saved for members who missed session
+
+**Technical Specifications:**
+- WebRTC-based video conferencing (support 8 participants)
+- Screen sharing capability
+- In-meeting chat
+- Recording with opt-in consent
+- Automated transcription (premium feature)
+
+### F5: Asynchronous Group Chat
+**Description:** Private, persistent text chat for each peer group enabling 24/7 connection between video meetings
+
+**User Workflow:**
+1. Each peer group has dedicated chat thread
+2. Members can post messages, questions, or updates anytime
+3. Other members notified (push/email/SMS based on preferences)
+4. Can share photos, links, and short videos
+5. React with emojis for quick support
+6. Search message history
+
+**Business Logic:**
+- Message retention: unlimited for premium, 90 days for free
+- Moderation flags for inappropriate content
+- AI companion can provide interim support in group chat
+- Members can mute notifications temporarily
+
+**Secondary Features (Nice to Have - Post-MVP):**
+
+### F6: Self-Care Module
+- **Description:** Personalized self-care plans, wellness challenges, and caregiver-specific content library
+- **Priority:** High - Addresses burnout prevention
+- **Timeline:** Phase 2 (Month 7-9)
+
+### F7: Resource Library & Local Services
+- **Description:** Curated caregiving resources, how-to videos, and location-based service directory
+- **Priority:** Medium - Valuable but not core to emotional support
+- **Timeline:** Phase 3 (Month 10-12)
+
+### F8: Calendar Integration & Reminders
+- **Description:** Sync with Google Calendar, medication reminders, appointment tracking
+- **Priority:** Medium - Nice convenience feature
+- **Timeline:** Phase 3 (Month 10-12)
+
+### F9: Health Data Integration
+- **Description:** Connect with wearables, track parent's health metrics, share with healthcare providers
+- **Priority:** Low - Expansion opportunity
+- **Timeline:** Phase 4 (Year 2+)
+
+### F10: Corporate Wellness Portal
+- **Description:** White-label solution for employer wellness programs with admin dashboards
+- **Priority:** High - Key revenue stream
+- **Timeline:** Phase 2-3 (Month 7-12)
+
+**Feature Prioritization (MoSCoW Method):**
+
+**Must Have (MVP):**
+- User profile & assessment system
+- AI-powered peer matching
+- AI companion chat
+- Peer group video meetings
+- Asynchronous group chat
+- Basic user settings & privacy controls
+
+**Should Have (Phase 2):**
+- Self-care module
+- Corporate wellness portal
+- Advanced AI features (voice calls, photo analysis)
+- Enhanced notifications system
+
+**Could Have (Phase 3):**
+- Resource library
+- Calendar integration
+- Local services directory
+- Advanced analytics dashboard
+
+**Won't Have (Not Now):**
+- Health data integration
+- Medication management system
+- Full electronic health record (EHR) integration
+- Native caregiver marketplace
+
+**Impact vs. Effort Matrix:**
+
+| Feature | User Value | Business Value | Effort | Priority |
+|---------|-----------|---------------|--------|----------|
+| AI Companion | Very High | High | High | Must Have |
+| Peer Matching | Very High | Very High | Medium | Must Have |
+| Video Meetings | High | High | Medium | Must Have |
+| Self-Care Module | High | Medium | Low | Should Have |
+| Corporate Portal | Medium | Very High | High | Should Have |
+| Calendar Integration | Medium | Low | Medium | Could Have |
+| Health Data Integration | High | Medium | Very High | Won't Have |
+
+---
+
+## 5. Technical Requirements
+
+**Architecture Specifications:**
+
+### System Architecture Overview
+SocialLoop will use a modern, scalable microservices architecture deployed on cloud infrastructure:
+
+**Architecture Pattern:** Serverless + Microservices Hybrid
+- **Frontend:** Next.js 15 (React) web app + React Native mobile apps
+- **Backend:** Node.js microservices on AWS Lambda / Vercel Edge Functions
+- **Database:** PostgreSQL (Neon) for relational data, Redis for caching
+- **AI Services:** OpenAI GPT-4 for conversational AI, custom fine-tuned models for matching algorithm
+- **Real-time:** WebSocket connections for chat and video
+- **File Storage:** Cloudflare R2 for user-uploaded content
+- **Authentication:** Better Auth v1.2.8 with Google OAuth
+
+### Component & Service Definitions
+
+**Frontend Services:**
+1. **Web App (Next.js 15)**
+   - Server-side rendering for SEO
+   - Progressive Web App (PWA) capabilities
+   - Responsive design (mobile-first)
+   
+2. **Mobile Apps (React Native)**
+   - iOS and Android native apps
+   - Push notification support
+   - Offline-first architecture for chat
+
+**Backend Microservices:**
+
+1. **User Service**
+   - Authentication and authorization
+   - Profile management
+   - Assessment quiz logic
+   
+2. **Matching Service**
+   - Peer matching algorithm
+   - Group formation and management
+   - Re-matching logic
+   
+3. **AI Companion Service**
+   - OpenAI API integration
+   - Conversation context management
+   - Crisis detection and escalation
+   - Personalization engine
+   
+4. **Communication Service**
+   - WebRTC signaling for video
+   - Chat message routing
+   - Notification delivery
+   
+5. **Content Service**
+   - Resource library management
+   - Self-care content delivery
+   - User-generated content moderation
+
+### Data Flow & Integration Points
+
+```
+User → Next.js Frontend → API Gateway → Microservices → Database
+                                      ↓
+                                  AI Services (OpenAI)
+                                      ↓
+                                  Notification Service → Push/Email/SMS
+```
+
+**Key Integration Points:**
+- OpenAI API for conversational AI
+- Twilio SendGrid for email
+- Twilio for SMS
+- AWS SNS for push notifications
+- Stripe for payment processing
+- Zoom API or WebRTC for video (evaluate during development)
+
+**Scalability & Performance:**
+- Horizontal scaling via serverless functions
+- Database read replicas for high traffic
+- CDN (Cloudflare) for static assets
+- Redis caching layer for frequently accessed data
+- Message queue (AWS SQS) for asynchronous processing
+
+---
+
+**API Requirements:**
+
+### Core API Endpoints
+
+**Authentication & User Management:**
+
+```typescript
+POST /api/auth/signup
+POST /api/auth/login
+POST /api/auth/logout
+GET  /api/auth/session
+POST /api/auth/google (OAuth)
+
+GET    /api/users/:userId
+PUT    /api/users/:userId
+DELETE /api/users/:userId
+POST   /api/users/:userId/assessment
+GET    /api/users/:userId/profile
+```
+
+**Matching & Groups:**
+
+```typescript
+POST /api/matching/request
+GET  /api/matching/status
+POST /api/matching/accept
+POST /api/matching/decline
+
+GET  /api/groups/:groupId
+GET  /api/groups/:groupId/members
+POST /api/groups/:groupId/schedule
+GET  /api/groups/:groupId/meetings
+```
+
+**AI Companion:**
+
+```typescript
+POST /api/ai/chat
+GET  /api/ai/chat/:conversationId/history
+POST /api/ai/checkin (daily check-in)
+POST /api/ai/crisis (crisis intervention)
+GET  /api/ai/insights (weekly insights report)
+```
+
+**Communication:**
+
+```typescript
+POST /api/chat/:groupId/message
+GET  /api/chat/:groupId/messages
+POST /api/video/:groupId/start
+POST /api/video/:groupId/join
+GET  /api/video/:groupId/recording
+```
+
+**Request/Response Formats:**
+
+All API responses follow consistent JSON structure:
+
+```json
+{
+  "success": true,
+  "data": { ... },
+  "message": "Optional success message",
+  "timestamp": "2025-01-15T12:00:00Z"
+}
+
+// Error Response
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_INPUT",
+    "message": "User-friendly error message",
+    "details": { ... }
+  },
+  "timestamp": "2025-01-15T12:00:00Z"
+}
+```
+
+**Authentication & Authorization:**
+- JWT tokens with 7-day expiration
+- Refresh tokens for mobile apps
+- Role-based access control (User, Premium, Admin)
+- API key authentication for enterprise/corporate endpoints
+
+**Rate Limiting:**
+- General API: 100 requests/minute per user
+- AI Chat: 20 messages/minute per user
+- Video creation: 5 rooms/hour per group
+- Registration: 5 attempts/hour per IP
+
+**Error Handling:**
+- HTTP status codes: 200 (success), 400 (bad request), 401 (unauthorized), 403 (forbidden), 404 (not found), 429 (rate limit), 500 (server error)
+- Detailed error messages for development, sanitized for production
+- Error logging to monitoring service (Sentry)
+
+---
+
+**Data Requirements:**
+
+### Database Schema (PostgreSQL)
+
+**Users Table:**
+```sql
+CREATE TABLE users (
+  id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  email VARCHAR(255) UNIQUE NOT NULL,
+  name VARCHAR(255) NOT NULL,
+  password_hash VARCHAR(255),
+  profile_image_url TEXT,
+  created_at TIMESTAMP DEFAULT NOW(),
+  updated_at TIMESTAMP DEFAULT NOW(),
+  last_login TIMESTAMP,
+  subscription_tier VARCHAR(50) DEFAULT 'free',
+  is_active BOOLEAN DEFAULT true
+);
+```
+
+**Caregiver Profiles:**
+```sql
+CREATE TABLE caregiver_profiles (
+  id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  user_id UUID REFERENCES users(id) ON DELETE CASCADE,
+  
+  -- Caregiving Situation
+  care_recipient_condition VARCHAR(100), -- dementia, mobility_issues, etc.
+  living_arrangement VARCHAR(50), -- co_resident, distance, nearby
+  caregiving_duration_months INT,
+  work_status VARCHAR(50), -- full_time, part_time, not_working
+  
+  -- Emotional Profile
+  stress_level INT CHECK (stress_level BETWEEN 1 AND 10),
+  isolation_score INT CHECK (isolation_score BETWEEN 1 AND 10),
+  primary_needs JSONB, -- ['emotional_support', 'practical_advice', ...]
+  
+  -- Personality & Preferences
+  communication_style VARCHAR(50), -- warm, practical, balanced
+  preferred_group_size INT,
+  availability_times JSONB, -- [{'day': 'monday', 'times': ['evening']}, ...]
+  
+  created_at TIMESTAMP DEFAULT NOW(),
+  updated_at TIMESTAMP DEFAULT NOW()
+);
+```
+
+**Peer Groups:**
+```sql
+CREATE TABLE peer_groups (
+  id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  name VARCHAR(255),
+  created_at TIMESTAMP DEFAULT NOW(),
+  status VARCHAR(50) DEFAULT 'active', -- active, inactive, archived
+  max_members INT DEFAULT 8,
+  meeting_schedule JSONB -- {'day': 'monday', 'time': '19:00', 'timezone': 'America/New_York'}
+);
+
+CREATE TABLE group_members (
+  id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  group_id UUID REFERENCES peer_groups(id) ON DELETE CASCADE,
+  user_id UUID REFERENCES users(id) ON DELETE CASCADE,
+  joined_at TIMESTAMP DEFAULT NOW(),
+  role VARCHAR(50) DEFAULT 'member', -- member, facilitator
+  is_active BOOLEAN DEFAULT true,
+  UNIQUE(group_id, user_id)
+);
+```
+
+**AI Conversations:**
+```sql
+CREATE TABLE ai_conversations (
+  id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  user_id UUID REFERENCES users(id) ON DELETE CASCADE,
+  created_at TIMESTAMP DEFAULT NOW(),
+  last_message_at TIMESTAMP DEFAULT NOW()
+);
+
+CREATE TABLE ai_messages (
+  id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  conversation_id UUID REFERENCES ai_conversations(id) ON DELETE CASCADE,
+  role VARCHAR(50), -- 'user' or 'assistant'
+  content TEXT NOT NULL,
+  metadata JSONB, -- sentiment, detected_crisis, etc.
+  created_at TIMESTAMP DEFAULT NOW()
+);
+```
+
+**Chat Messages:**
+```sql
+CREATE TABLE chat_messages (
+  id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  group_id UUID REFERENCES peer_groups(id) ON DELETE CASCADE,
+  user_id UUID REFERENCES users(id) ON DELETE SET NULL,
+  content TEXT NOT NULL,
+  message_type VARCHAR(50) DEFAULT 'text', -- text, image, video, file
+  attachments JSONB,
+  created_at TIMESTAMP DEFAULT NOW(),
+  edited_at TIMESTAMP,
+  is_deleted BOOLEAN DEFAULT false
+);
+```
+
+**Video Meetings:**
+```sql
+CREATE TABLE video_meetings (
+  id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  group_id UUID REFERENCES peer_groups(id) ON DELETE CASCADE,
+  scheduled_at TIMESTAMP NOT NULL,
+  started_at TIMESTAMP,
+  ended_at TIMESTAMP,
+  duration_minutes INT,
+  recording_url TEXT,
+  attendance JSONB, -- [{'user_id': '...', 'joined_at': '...', 'left_at': '...'}]
+  status VARCHAR(50) DEFAULT 'scheduled', -- scheduled, in_progress, completed, cancelled
+  created_at TIMESTAMP DEFAULT NOW()
+);
+```
+
+**Subscriptions (Polar.sh integration):**
+```sql
+CREATE TABLE subscriptions (
+  id TEXT PRIMARY KEY,
+  user_id UUID REFERENCES users(id),
+  product_id TEXT NOT NULL,
+  status TEXT NOT NULL,
+  amount INT NOT NULL,
+  currency TEXT NOT NULL,
+  recurring_interval TEXT NOT NULL,
+  current_period_start TIMESTAMP NOT NULL,
+  current_period_end TIMESTAMP NOT NULL,
+  cancel_at_period_end BOOLEAN DEFAULT false,
+  canceled_at TIMESTAMP,
+  created_at TIMESTAMP NOT NULL,
+  updated_at TIMESTAMP
+);
+```
+
+**Data Validation & Constraints:**
+- Email format validation (regex)
+- Stress and isolation scores: 1-10 scale
+- Phone numbers: E.164 format
+- Required fields enforced at database level
+- Foreign key constraints for referential integrity
+- Unique constraints on email, group membership
+- Check constraints for valid enum values
+
+**Privacy & Security Requirements:**
+- All personally identifiable information (PII) encrypted at rest (AES-256)
+- Sensitive fields (email, phone) hashed in logs
+- GDPR compliance: user data export and deletion capabilities
+- HIPAA considerations: conversations not stored in a HIPAA-compliant manner (user consent required)
+- Data retention policy: 
+  - Active users: indefinite
+  - Inactive users (>2 years): anonymized or deleted
+  - Deleted accounts: 30-day soft delete, then permanent removal
+
+---
+
+**Performance Specifications:**
+
+### Response Time Requirements
+
+**API Endpoints:**
+- Authentication: <500ms (p95)
+- User profile operations: <300ms (p95)
+- Matching algorithm: <5 seconds (p95)
+- AI chat response: <2 seconds (p95)
+- Chat message delivery: <200ms (p95)
+- Video connection establishment: <3 seconds (p95)
+
+**Page Load Times:**
+- Initial page load: <2 seconds (p95)
+- Subsequent navigation: <500ms (p95)
+- AI chat interface: <1 second (p95)
+- Video meeting join: <3 seconds (p95)
+
+### Throughput & Capacity Requirements
+
+**Concurrent Users:**
+- Year 1: Support 10,000 concurrent users
+- Year 2: Support 50,000 concurrent users
+- Year 3: Support 100,000+ concurrent users
+
+**AI Conversation Capacity:**
+- 10,000 simultaneous AI chat sessions
+- 1,000 messages/second system-wide
+- Average AI response time: <2 seconds
+
+**Video Meetings:**
+- 500 concurrent video rooms (8 participants each = 4,000 users)
+- 720p video quality minimum
+- <150ms latency for real-time communication
+
+**Database Performance:**
+- 1,000 queries/second sustained
+- Query response time <50ms (p95)
+- Database connection pool: 100 connections minimum
+
+### Availability & Reliability Requirements
+
+**Uptime Targets:**
+- Overall system: 99.5% uptime (43.8 hours downtime/year)
+- AI chat service: 99.9% uptime (8.76 hours downtime/year)
+- Video service: 99.5% uptime
+- Database: 99.9% uptime
+
+**Error Rate Tolerances:**
+- API errors: <0.1% of requests
+- Failed AI responses: <1% of messages
+- Video connection failures: <5% of attempts
+- Payment processing errors: <0.01%
+
+**Backup & Disaster Recovery:**
+- Database backups: Every 6 hours, retained for 30 days
+- Point-in-time recovery: Within 5 minutes of any backup
+- Recovery Time Objective (RTO): 4 hours
+- Recovery Point Objective (RPO): 1 hour (maximum data loss)
+
+**Monitoring & Alerting:**
+- Real-time monitoring of all critical services
+- Automated alerts for:
+  - API response time >5 seconds
+  - Error rate >1%
+  - Database CPU >80%
+  - Video service failures >5%
+- On-call rotation for critical incidents
+
+### Scalability Requirements
+
+**User Growth Projections:**
+- Month 6 (MVP launch): 1,000 users
+- Month 12: 10,000 users
+- Month 18: 25,000 users
+- Year 2: 50,000 users
+- Year 3: 100,000+ users
+
+**Auto-Scaling Policies:**
+- API servers: Scale up at 70% CPU, scale down at 30% CPU
+- AI service: Scale based on queue depth (>100 pending
+requests triggers scale-up)
+- Database: Read replicas added when primary >80% CPU
+- Video servers: Pre-scale for scheduled meetings
+
+**Data Volume Growth:**
+- Chat messages: 1M messages/month by Month 12
+- AI conversations: 500K conversations/month by Month 12
+- Video recordings: 10TB/year storage growth
+- User profiles: 100K profiles by Year 3
+
+---
+
+## 6. User Experience Requirements
+
+**Design Principles:**
+
+### Core UX Philosophy
+SocialLoop's design embodies **compassionate minimalism** - an interface that feels like a warm embrace, not a clinical tool. Every interaction should reduce cognitive load for already-overwhelmed caregivers while fostering genuine human connection.
+
+**Guiding Principles:**
+
+1. **Empathy-First Design**
+   - Language is warm, validating, and never judgmental
+   - Visual design uses soft, calming colors (blues, greens, warm neutrals)
+   - Error messages are supportive, not technical
+   - Empty states offer encouragement, not criticism
+
+2. **Cognitive Load Reduction**
+   - Maximum 3 primary actions visible on any screen
+   - Progressive disclosure: advanced features hidden until needed
+   - Smart defaults based on user profile
+   - Minimal form fields (ask only what's essential)
+
+3. **Mobile-First, Always Accessible**
+   - Thumb-zone optimization for one-handed use
+   - Large tap targets (minimum 48x48px)
+   - High contrast text (WCAG AA minimum, AAA preferred)
+   - Screen reader support for all interactive elements
+
+4. **Trust & Safety**
+   - Clear privacy indicators (who can see what)
+   - Optional anonymity in peer groups
+   - Easy access to safety resources and reporting
+   - Transparent AI disclosure ("You're talking to an AI companion")
+
+5. **Emotional Resonance**
+   - Micro-interactions that feel human (subtle animations, thoughtful loading states)
+   - Celebratory moments for small wins (first group meeting, 30-day streak)
+   - Personalization that feels intentional, not creepy
+
+**Design System & Style Guide:**
+
+Based on the existing Next.js starter kit foundation:
+
+- **Primary Colors:**
+  - Primary Blue: `#0071e3` (Apple-inspired, conveys trust)
+  - Success Green: `#34c759` (encouragement, growth)
+  - Calming Teal: `#00C4B4` (emotional support accent)
+  
+- **Typography:**
+  - System fonts: `-apple-system, BlinkMacSystemFont, "San Francisco"` (familiar, readable)
+  - Headings: 600 weight, tight tracking
+  - Body: 400 weight, 1.6 line height for readability
+  
+- **Spacing:**
+  - Base unit: 8px grid system
+  - Generous whitespace to reduce visual clutter
+  - Comfortable padding around interactive elements
+
+- **Components:**
+  - Rounded corners (10px radius) for approachability
+  - Soft shadows for depth without harshness
+  - Subtle transitions (200ms ease-in-out)
+
+**Accessibility Requirements (WCAG 2.1 Level AA Minimum):**
+
+- **Visual:**
+  - Minimum contrast ratio: 4.5:1 for text, 3:1 for UI elements
+  - All information conveyed by color has text/icon alternative
+  - Supports browser zoom up to 200% without horizontal scrolling
+  - Focus indicators visible on all interactive elements
+
+- **Auditory:**
+  - Video captions for all recorded meetings
+  - Visual indicators for sound notifications
+
+- **Motor:**
+  - All functionality keyboard-accessible
+  - No time-based interactions (or generous timeouts)
+  - Voice input supported for AI chat
+
+- **Cognitive:**
+  - Simple, consistent navigation
+  - Clear error recovery paths
+  - Plain language (Flesch-Kincaid Grade 8 maximum)
+
+---
+
+**Interface Requirements:**
+
+### Key User Flows & Wireframes
+
+**1. Onboarding Flow:**
+
+*Screen 1: Welcome*
+- Headline: "You don't have to do this alone"
+- Subhead: "Connect with caregivers who truly understand, plus a 24/7 AI companion"
+- CTA: "Get Started (5 minutes)" / "Sign in with Google"
+
+*Screen 2-6: Caregiver Assessment (Progressive)*
+```
+Screen 2: "Tell us about your caregiving situation"
+- Who are you caring for? (parent, spouse, other)
+- What's their primary condition? (dropdown with common conditions)
+- Living arrangement? (co-resident, distance, nearby)
+
+Screen 3: "How are you holding up?"
+- Stress level slider (1-10) with empathetic labels
+  - 1: "Managing well"
+  - 5: "Feeling stretched"
+  - 10: "Completely overwhelmed"
+- Isolation level: "How alone do you feel?"
+
+Screen 4: "What do you need most right now?"
+- Multi-select cards:
+  - "Someone to listen without judgment"
+  - "Practical caregiving advice"
+  - "24/7 emotional support"
+  - "Learn from others' experiences"
+
+Screen 5: "Help us match you with the right people"
+- Communication preferences:
+  - "I prefer warm, empathetic conversations"
+  - "I like practical, solution-focused support"
+  - "Somewhere in between"
+- Availability for video meet-ups (day/time selector)
+
+Screen 6: "Your Personalized Insights"
+- Summary card: "You're experiencing [condition] caregiver stress while [work situation]"
+- "We're matching you with others who understand..."
+- CTA: "Find My Support Group"
+```
+
+**2. Dashboard (Home Screen):**
+
+```
+┌─────────────────────────────────────────┐
+│  SocialLoop                    [Profile] │
+├─────────────────────────────────────────┤
+│                                          │
+│  👋 Hi Sarah, how are you today?        │
+│                                          │
+│  ┌──────────────────────────────────┐  │
+│  │  💬 AI Companion                  │  │
+│  │  "I'm here if you need to talk..." │  │
+│  │  [Start Conversation]              │  │
+│  └──────────────────────────────────┘  │
+│                                          │
+│  Your Support Group: [The Navigators]   │
+│  ┌──────────────────────────────────┐  │
+│  │  👥 3 new messages                │  │
+│  │  📅 Next meeting: Mon 7pm ET      │  │
+│  │  [Open Group Chat]                │  │
+│  └──────────────────────────────────┘  │
+│                                          │
+│  Today's Self-Care Tip                  │
+│  "Take 5 deep breaths right now"       │
+│  [View Today's Plan]                    │
+│                                          │
+│  ── Bottom Navigation ──                │
+│  [Home] [Chat] [Groups] [Resources]    │
+└─────────────────────────────────────────┘
+```
+
+**3. AI Companion Chat Interface:**
+
+```
+┌─────────────────────────────────────────┐
+│  ← AI Companion              [Menu ⋮]   │
+├─────────────────────────────────────────┤
+│                                          │
+│  You (2:30 PM)                          │
+│  I'm so exhausted. Mom had another      │
+│  bad night and I missed my work         │
+│  deadline.                              │
+│                                          │
+│     AI Companion (2:30 PM)              │
+│     I hear you, Sarah. Sleepless nights │
+│     with dementia care plus work        │
+│     pressure—that's incredibly hard.    │
+│     You're doing more than most people  │
+│     could handle.                       │
+│                                          │
+│     Would it help to talk through this, │
+│     or would you prefer some practical  │
+│     strategies for tonight?             │
+│                                          │
+│  [Suggested Responses]                  │
+│  💬 Let me vent  🔧 Give me tips        │
+│                                          │
+├─────────────────────────────────────────┤
+│  [Type a message...]            [Send]  │
+└─────────────────────────────────────────┘
+```
+
+**4. Peer Group Video Meeting:**
+
+```
+┌─────────────────────────────────────────┐
+│  The Navigators - Weekly Check-in       │
+│  ───────────────────────────────────    │
+│  ┌─────┐ ┌─────┐ ┌─────┐ ┌─────┐      │
+│  │ 👤  │ │ 👤  │ │ 👤  │ │ 👤  │      │
+│  │Sarah│ │ Mike│ │ Lisa│ │ Tom │      │
+│  └─────┘ └─────┘ └─────┘ └─────┘      │
+│                                          │
+│  [Discussion Prompt: Optional]          │
+│  💭 "What was your biggest challenge    │
+│       this week?"                       │
+│                                          │
+│  ── Controls ──                         │
+│  [🎤 Mute] [📹 Video] [💬 Chat] [⋮]  │
+└─────────────────────────────────────────┘
+```
+
+**Navigation & Information Architecture:**
+
+```
+App Structure:
+
+Home (Dashboard)
+├── AI Companion Chat
+├── My Support Group
+│   ├── Group Chat
+│   ├── Video Meetings
+│   │   ├── Schedule New
+│   │   └── Past Recordings
+│   └── Member Profiles
+├── Resources
+│   ├── Self-Care Plans
+│   ├── Caregiving Library
+│   └── Local Services (Future)
+├── Settings
+│   ├── Profile & Assessment
+│   ├── Privacy & Safety
+│   ├── Notifications
+│   └── Subscription
+```
+
+**Interactive Elements & Behaviors:**
+
+1. **AI Companion Response Indicators:**
+   - Typing animation with avatar pulse
+   - Sentiment-aware emoji reactions (😊 for encouragement, 💙 for empathy)
+   - "Crisis mode" indicator (red accent) when detecting high stress
+
+2. **Group Chat Presence:**
+   - "Typing..." indicators for peers
+   - Read receipts (optional, privacy-respecting)
+   - Reaction emojis for quick support (❤️, 💪, 🙏)
+
+3. **Video Meeting Experience:**
+   - Grid view (equal size) or speaker view (active speaker prominent)
+   - Hand raise feature for turn-taking
+   - Live captions toggle
+   - Automatic recording start with consent prompt
+
+4. **Notification Strategy:**
+   - **High Priority (Push):** Crisis AI responses, meeting starting soon, direct mentions
+   - **Medium Priority (In-app badge):** New group messages, weekly insights ready
+   - **Low Priority (Email digest):** Weekly group summary, self-care reminders
+
+**Responsive Design Requirements:**
+
+*Mobile (320px - 767px):*
+- Single-column layouts
+- Bottom sheet modals (not full-page)
+- Hamburger menu for secondary navigation
+- Swipe gestures (swipe left to delete message)
+
+*Tablet (768px - 1024px):*
+- Two-column layouts where appropriate (e.g., chat list + conversation)
+- Side panel navigation
+- Picture-in-picture video
+
+*Desktop (1025px+):*
+- Three-column layouts for chat (groups list | conversation | details)
+- Persistent sidebar navigation
+- Multi-window video support
+
+---
+
+**Usability Criteria:**
+
+### Task Completion Success Rates (MVP)
+
+Users must be able to complete these tasks with >80% success rate within 3 attempts:
+
+| Task | Success Rate Target | Time Target |
+|------|-------------------|-------------|
+| Complete onboarding assessment | 90% | <8 minutes |
+| Send first AI chat message | 95% | <30 seconds |
+| Join peer group chat | 90% | <1 minute |
+| Schedule/join video meeting | 85% | <2 minutes |
+| Find and use self-care tip | 80% | <90 seconds |
+| Adjust notification settings | 85% | <2 minutes |
+
+**User Satisfaction Scores:**
+
+*System Usability Scale (SUS) Targets:*
+- MVP (Month 6): SUS score >70 ("Good")
+- Phase 2 (Month 12): SUS score >80 ("Excellent")
+- Mature product (Month 18+): SUS score >85
+
+*Net Promoter Score (NPS):*
+- MVP: NPS >30 (Acceptable)
+- Phase 2: NPS >50 (Excellent)
+- Mature product: NPS >60 (World-class)
+
+**Learning Curve & Onboarding:**
+
+*Time to First Value:*
+- First AI conversation: <5 minutes from signup
+- First peer group match: <48 hours
+- First video meeting attended: <7 days
+
+*Onboarding Completion Rate:*
+- Target: >75% of users complete full assessment
+- Measure: Drop-off rate at each step
+- Optimization: A/B test assessment length and format
+
+*Feature Adoption Metrics:*
+- AI chat: 80% of users send >1 message in first week
+- Peer groups: 70% attend first scheduled meeting
+- Self-care: 50% engage with self-care module in first month
+
+**Error Prevention & Recovery:**
+
+*Proactive Error Prevention:*
+- Inline validation for form inputs (real-time)
+- Clear field requirements ("Your email address")
+- Confirmation modals for destructive actions (leave group, delete account)
+- Auto-save for long-form content (journal entries, notes)
+
+*Error Recovery Paths:*
+- "Undo" option for accidental deletions (30-second window)
+- Clear error messages with solutions:
+  - ❌ "Error: Invalid input"
+  - ✅ "Please enter a valid email address (e.g., you@example.com)"
+- Help tooltips accessible from error states
+- Easy access to support (in-app chat, email)
+
+*Graceful Degradation:*
+- Offline mode for chat (messages queue and send when reconnected)
+- Low-bandwidth video fallback (audio-only with profile pictures)
+- Cached content when API is unavailable
+
+---
+
+## 7. Non-Functional Requirements
+
+**Security Requirements:**
+
+### Authentication & Authorization
+
+**User Authentication:**
+- OAuth 2.0 via Google Sign-In (primary method)
+- Email/password as fallback (encrypted with bcrypt, salt rounds: 12)
+- Multi-factor authentication (MFA) optional for users, required for admin accounts
+- Session management via Better Auth v1.2.8
+  - JWT access tokens (15-minute expiration)
+  - Refresh tokens (7-day expiration, rotated on use)
+  - Secure HTTP-only cookies for web, encrypted storage for mobile
+
+**Authorization Model:**
+- Role-Based Access Control (RBAC):
+  - **User:** Standard caregiver (free tier)
+  - **Premium User:** Paid subscription features
+  - **Group Facilitator:** Can manage group settings
+  - **Admin:** Platform management and moderation
+  - **Super Admin:** Full system access
+
+**API Security:**
+- All API calls require valid JWT in Authorization header
+- Rate limiting per user/IP (see Performance Specifications)
+- API key authentication for corporate/enterprise integrations
+- CORS policy: whitelist approved domains only
+
+### Data Encryption & Protection
+
+**Encryption at Rest:**
+- Database: AES-256 encryption for all PII fields (email, name, phone, profile data)
+- File storage (R2): AES-256 encryption for uploaded content (photos, recordings)
+- Backup encryption: AES-256 for all database backups
+- Key management: AWS KMS or equivalent for encryption key rotation (90-day cycle)
+
+**Encryption in Transit:**
+- TLS 1.3 minimum for all client-server communication
+- Certificate pinning for mobile apps
+- HTTPS enforced (HSTS headers, redirect HTTP → HTTPS)
+- WebSocket connections secured via WSS (WebSocket Secure)
+
+**Data Masking & Anonymization:**
+- Email addresses masked in logs: `user@example.com` → `u***@e*****.com`
+- Chat content not logged in plain text
+- AI conversation summaries stored, not full transcripts (unless user opts in)
+- User IDs anonymized in analytics (hashed UUIDs)
+
+### Compliance Requirements
+
+**GDPR (General Data Protection Regulation):**
+- Right to access: Users can export all personal data (JSON format)
+- Right to erasure: Users can request account deletion (30-day soft delete, then permanent)
+- Data portability: Export includes all user-generated content
+- Consent management: Explicit opt-in for marketing emails, data sharing
+- Data Processing Agreement (DPA) for corporate customers
+- EU data residency option (AWS Europe regions)
+
+**CCPA (California Consumer Privacy Act):**
+- "Do Not Sell My Personal Information" opt-out
+- Privacy notice disclosures on data collection/use
+- Right to know what data is collected and with whom it's shared
+
+**HIPAA Considerations:**
+- **Not HIPAA-compliant by default** (PHI not stored in compliant manner)
+- User consent required: "Conversations are for emotional support, not medical advice"
+- Clear disclaimer: "Do not share Protected Health Information (PHI) in chats"
+- Future HIPAA-compliant tier for healthcare partnerships (separate infrastructure)
+
+**Accessibility Compliance:**
+- WCAG 2.1 Level AA minimum
+- Voluntary adherence to Section 508 (US federal accessibility standard)
+- Regular accessibility audits (quarterly)
+
+### Security Testing & Validation
+
+**Penetration Testing:**
+- Annual third-party penetration tests (OWASP Top 10 focus)
+- Quarterly internal security reviews
+- Bug bounty program (post-MVP, rewards: $100-$5,000)
+
+**Vulnerability Management:**
+- Automated dependency scanning (Snyk, Dependabot)
+- Weekly vulnerability scans of infrastructure
+- 30-day SLA for critical vulnerability patches
+- 90-day SLA for medium/low vulnerabilities
+
+**Incident Response Plan:**
+- Security incident response team (SIRT) with 24/7 on-call
+- Data breach notification process (72-hour disclosure for GDPR compliance)
+- Forensic logging for security events (retained 1 year)
+- Post-incident review and remediation tracking
+
+---
+
+**Performance Requirements:**
+
+(See Section 5: Technical Requirements - Performance Specifications for detailed targets)
+
+**Summary:**
+- Page load times: <2s (p95)
+- AI chat responses: <2s (p95)
+- API response times: <500ms (p95)
+- Video connection: <3s to establish
+- 99.5% overall uptime, 99.9% for AI chat service
+
+---
+
+**Reliability Requirements:**
+
+### Uptime & Availability Targets
+
+**Service-Level Agreements (SLAs):**
+
+| Service | Uptime Target | Max Downtime/Year | Priority |
+|---------|--------------|-------------------|----------|
+| Overall Platform | 99.5% | 43.8 hours | P1 |
+| AI Chat Service | 99.9% | 8.76 hours | P0 |
+| Authentication | 99.9% | 8.76 hours | P0 |
+| Video Meetings | 99.5% | 43.8 hours | P1 |
+| Chat Messaging | 99.7% | 26.28 hours | P1 |
+| Database | 99.9% | 8.76 hours | P0 |
+
+**Planned Maintenance Windows:**
+- Scheduled: Sundays 2-4 AM ET (lowest traffic period)
+- Frequency: Monthly for database maintenance
+- Advance notice: 7 days via email and in-app banner
+- Rollback plan required for all deployments
+
+### Error Rate & Failure Tolerances
+
+**Acceptable Error Rates:**
+- API requests: <0.1% error rate (500, 502, 503, 504 responses)
+- AI chat responses: <1% failures (must fallback to "I'm having trouble right now...")
+- Video connections: <5% establishment failures
+- Database queries: <0.01% errors
+- Payment processing: <0.01% failures (Stripe SLA)
+
+**Failure Handling:**
+- Graceful degradation (AI unavailable → fallback to cached responses)
+- Retry logic with exponential backoff (max 3 retries)
+- Circuit breaker pattern for third-party services (OpenAI, Stripe)
+- User-facing error messages with actionable guidance
+
+### Backup & Disaster Recovery
+
+**Database Backup Strategy:**
+- **Frequency:** Automated backups every 6 hours
+- **Retention:** 
+  - Daily backups: 30 days
+  - Weekly backups: 90 days
+  - Monthly backups: 1 year
+- **Storage:** Encrypted backups in geographically separate region (AWS S3 Cross-Region Replication)
+- **Testing:** Monthly backup restoration test to staging environment
+
+**Point-in-Time Recovery (PITR):**
+- Database transaction logs retained for 7 days
+- Ability to restore to any point within 5 minutes of any backup
+- Maximum data loss (RPO): 1 hour
+
+**Recovery Time Objectives (RTO) & Recovery Point Objectives (RPO):**
+
+| Service | RTO (Max Downtime) | RPO (Max Data Loss) |
+|---------|-------------------|-------------------|
+| Database | 4 hours | 1 hour |
+| AI Chat Service | 2 hours | Real-time (no data loss) |
+| User Authentication | 2 hours | 15 minutes |
+| File Storage (R2) | 4 hours | 6 hours |
+
+**Disaster Recovery Scenarios:**
+
+1. **Database Failure:**
+   - Automatic failover to read replica (promoted to primary)
+   - RTO: <15 minutes via automated failover
+   - RPO: <5 minutes (replication lag)
+
+2. **Complete Region Outage:**
+   - Manual failover to backup region
+   - RTO: 4 hours (DNS propagation + application deployment)
+   - RPO: Last backup (6 hours maximum)
+
+3. **Ransomware/Data Corruption:**
+   - Restore from clean backup (isolated storage)
+   - RTO: 6 hours (depends on data volume)
+   - RPO: Up to 6 hours (last clean backup)
+
+### Monitoring & Alerting Systems
+
+**Real-Time Monitoring (24/7):**
+- Application Performance Monitoring (APM): Sentry, Datadog, or New Relic
+- Infrastructure monitoring: AWS CloudWatch or equivalent
+- Uptime monitoring: Pingdom or UptimeRobot (external checks every 1 minute)
+- Log aggregation: ELK stack (Elasticsearch, Logstash, Kibana) or CloudWatch Logs
+
+**Alerting Thresholds & Escalation:**
+
+| Metric | Warning Threshold | Critical Threshold | Escalation |
+|--------|------------------|-------------------|-----------|
+| API Response Time | >3s (p95) | >5s (p95) | Warning → Slack; Critical → PagerDuty |
+| Error Rate | >0.5% | >1% | Warning → Slack; Critical → PagerDuty |
+| Database CPU | >70% | >85% | Warning → Slack; Critical → Email + PagerDuty |
+| AI Service Failures | >5% | >10% | Warning → Slack; Critical → PagerDuty |
+| Disk Space | >80% | >90% | Warning → Email; Critical → PagerDuty |
+
+**On-Call Rotation:**
+- 24/7 on-call engineer (rotates weekly)
+- Primary and backup on-call assignments
+- P0 incidents: Acknowledge within 15 minutes, resolve within 2 hours
+- P1 incidents: Acknowledge within 1 hour, resolve within 4 hours
+- Post-incident reviews (PIR) for all P0/P1 incidents within 48 hours
+
+**Health Check Endpoints:**
+- `/health` - Basic liveness check (200 OK if service running)
+- `/health/ready` - Readiness check (200 OK if can serve traffic)
+- `/health/deep` - Database connectivity, AI service status, cache health
+
+---
+
+**Scalability Requirements:**
+
+### User Growth Projections
+
+| Milestone | Active Users | Monthly Active Users (MAU) | Concurrent Users |
+|-----------|-------------|---------------------------|-----------------|
+| MVP Launch (Month 6) | 1,000 | 1,500 | 100 |
+| End of Year 1 | 10,000 | 15,000 | 1,000 |
+| Month 18 | 25,000 | 37,500 | 2,500 |
+| End of Year 2 | 50,000 | 75,000 | 5,000 |
+| End of Year 3 | 100,000+ | 150,000+ | 10,000+ |
+
+**Conversation Volume Projections:**
+
+| Metric | Month 6 | Month 12 | Month 18 | Year 2 |
+|--------|---------|----------|----------|--------|
+| AI Conversations/Month | 50K | 500K | 1.25M | 2.5M |
+| Chat Messages/Month | 100K | 1M | 2.5M | 5M |
+| Video Meetings/Month | 500 | 5,000 | 12,500 | 25,000 |
+| Storage (Recordings) | 50GB | 500GB | 1.25TB | 2.5TB |
+
+### Infrastructure Scaling Strategy
+
+**Horizontal Scaling (Preferred):**
+- **API Services:** Serverless functions (AWS Lambda / Vercel Edge Functions) auto-scale based on load
+- **Database Read Replicas:** Add replicas when primary CPU >70% sustained
+- **AI Service:** Message queue (AWS SQS) buffers requests, workers scale based on queue depth
+- **Video Infrastructure:** Pre-scale video servers for scheduled meetings (predictive scaling)
+
+**Vertical Scaling (When Needed):**
+- Database primary instance: Upgrade from t3.large → r6g.xlarge → r6g.2xlarge as needed
+- Redis cache: Upgrade memory tier when hit rate <95%
+
+**Auto-Scaling Policies:**
+
+*API Servers (Lambda/Vercel):*
+- Scale up: Concurrent requests >100 per instance
+- Scale down: Idle >5 minutes
+- Max concurrency: 1,000 per function (AWS limit)
+
+*Database:*
+- Read replicas: Add replica when primary CPU >70% for 10 minutes
+- Connection pooling: Max 500 connections per instance
+
+*AI Service Workers:*
+- Scale up: SQS queue depth >100 messages for 2 minutes
+- Scale down: Queue empty for 10 minutes
+- Min workers: 2, Max workers: 50
+
+*Video Service:*
+- Pre-scale 1 hour before scheduled meetings (based on calendar data)
+- Emergency scale: Add capacity if >80% rooms in use
+
+### Geographic Expansion Requirements
+
+**Phase 1 (Year 1):** US-only
+- Single AWS region (us-east-1)
+- CloudFront CDN for static assets
+
+**Phase 2 (Year 2):** North America
+- Add AWS region (us-west-2) for West Coast users
+- Database replication to secondary region
+- Latency-based routing
+
+**Phase 3 (Year 3):** International
+- EU region (eu-west-1) for GDPR compliance
+- Multi-region database architecture
+- Localized content and translations
+
+### Database Sharding Strategy (Future)
+
+**When to Shard:** Database size >1TB or query latency >100ms (p95)
+
+**Sharding Approach:**
+- Shard by `user_id` (consistent hashing)
+- Each shard supports 50,000 users
+- Cross-shard queries avoided where possible (e.g., peer groups on same shard)
+
+---
+
+## 8. Success Metrics & Analytics
+
+**Key Performance Indicators (KPIs):**
+
+### User Acquisition & Activation
+
+**Acquisition Metrics:**
+
+| Metric | Month 6 (MVP) | Month 12 | Month 18 | Target |
+|--------|--------------|----------|----------|--------|
+| New Signups | 500/month | 2,000/month | 5,000/month | 10% MoM growth |
+| Organic Signups (%) | 30% | 50% | 60% | >50% organic |
+| Paid Acquisition (CAC) | $75 | $50 | $40 | <$50 |
+| Signup Conversion Rate | 35% | 45% | 50% | >40% |
+
+**Activation Metrics (First Week):**
+- Assessment completion rate: >75%
+- First AI conversation: >80% of users
+- Peer group matched: >90% within 48 hours
+- First group chat message sent: >60%
+- First video meeting attended: >40% within 7 days
+
+**Time to First Value:**
+- First AI conversation: <5 minutes from signup
+- First peer group match: <48 hours
+- First meaningful peer connection: <7 days
+
+### User Engagement & Retention
+
+**Daily/Weekly/Monthly Active Users (DAU/WAU/MAU):**
+
+| Metric | Month 6 | Month 12 | Month 18 | Target |
+|--------|---------|----------|----------|--------|
+| DAU | 300 | 3,000 | 7,500 | 30% of total users |
+| WAU | 600 | 6,000 | 15,000 | 60% of total users |
+| MAU | 900 | 9,000 | 22,500 | 90% of total users |
+| DAU/MAU Ratio | 33% | 33% | 33% | >30% (sticky product) |
+
+**Engagement Metrics:**
+
+*AI Companion Engagement:*
+- Users with 3+ AI conversations/week: >70%
+- Average AI messages per user per week: 15+
+- AI conversation satisfaction (thumbs up/down): >85% positive
+- Repeat AI users (return next day): >60%
+
+*Peer Group Engagement:*
+- Weekly video meeting attendance: >70% of group members
+- Daily group chat activity: >50% of members post at least once/week
+- Peer group retention (still active after 3 months): >80%
+
+*Self-Care Engagement:*
+- Users engaging with self-care content: >50% monthly
+- Self-care plan completion rate: >30%
+
+**Retention Metrics:**
+
+| Cohort | Day 1 | Day 7 | Day 30 | Day 90 | Day 180 |
+|--------|-------|-------|--------|--------|---------|
+| Retention Rate | 100% | 60% | 40% | 30% | 25% |
+| Churn Rate | 0% | 40% | 60% | 70% | 75% |
+
+**Target: <5% Monthly Churn Rate (Premium Users)**
+
+**Churn Reduction Strategies:**
+- Exit surveys for churned users (understand "why")
+- Win-back campaigns for inactive users (30+ days no activity)
+- Proactive outreach for at-risk users (declining engagement)
+
+### Feature Adoption & Usage
+
+**Core Feature Adoption (Within First 30 Days):**
+
+| Feature | Adoption Rate | Usage Frequency | Target |
+|---------|--------------|----------------|--------|
+| AI Companion | 80% | 3+ times/week | >70% adoption |
+| Peer Group Chat | 70% | 5+ times/week | >60% adoption |
+| Video Meetings | 60% | 1+ time/week | >50% adoption |
+| Self-Care Module | 50% | 2+ times/month | >40% adoption |
+
+**Premium Feature Adoption:**
+- Advanced AI features (voice calls): 40% of premium users
+- AI insights reports: 60% of premium users
+- Recording access: 80% of groups
+
+**Feature Success Metrics:**
+- Net Promoter Score (NPS) per feature
+- Feature satisfaction score (1-5 scale)
+- Feature abandonment rate (<10% target)
+
+### Business Metrics & Revenue Impact
+
+**Revenue Metrics:**
+
+| Metric | Month 6 (MVP) | Month 12 | Month 18 | Year 2 |
+|--------|--------------|----------|----------|--------|
+| Monthly Recurring Revenue (MRR) | $5K | $50K | $150K | $300K |
+| Annual Recurring Revenue (ARR) | $60K | $600K | $1.8M | $3.6M |
+| Average Revenue Per User (ARPU) | $10 | $12 | $15 | $18 |
+| Lifetime Value (LTV) | $150 | $200 | $250 | $300 |
+
+**Conversion Metrics:**
+- Free to paid conversion rate: 15% (industry benchmark: 2-5%, target: >10%)
+- Trial to paid conversion: 25% (target: >20%)
+- Upsell rate (free → premium): 5% monthly
+- Downgrade rate: <2% monthly
+
+**Customer Acquisition Cost (CAC) & LTV:CAC Ratio:**
+- Target CAC: <$50
+- Target LTV: $200+
+- Target LTV:CAC Ratio: >4:1 (healthy SaaS metric)
+
+**Churn Impact:**
+- Monthly revenue churn: <5%
+- Net revenue retention: >100% (expansion revenue offsets churn)
+
+**Corporate/Enterprise Metrics (Phase 2+):**
+- Enterprise deals closed: 3 by Month 18
+- Average contract value (ACV): $50,000
+- Enterprise churn: <10% annually
+
+---
+
+**Analytics Implementation:**
+
+### Tracking Requirements & Events
+
+**Analytics Stack:**
+- **Product Analytics:** PostHog (self-hosted option for privacy compliance)
+- **Business Intelligence:** Metabase or Mode for custom dashboards
+- **Error Tracking:** Sentry for application errors
+- **Session Replay:** PostHog or Hotjar for UX debugging (user consent required)
+
+**Event Taxonomy (Critical Events to Track):**
+
+*User Lifecycle Events:*
+```javascript
+// Signup & Onboarding
+track('user_signed_up', { method: 'google' | 'email' });
+track('assessment_started');
+track('assessment_completed', { stress_level, isolation_score });
+track('profile_created', { caregiving_condition, work_status });
+
+// Activation Events
+track('first_ai_conversation');
+track('peer_group_matched', { group_id, match_time_hours });
+track('first_group_message_sent');
+track('first_video_meeting_attended');
+
+// Engagement Events
+track('ai_message_sent', { conversation_id, character_count });
+track('ai_response_rated', { rating: 'positive' | 'negative' });
+track('group_chat_message_sent', { group_id });
+track('video_meeting_joined', { group_id, meeting_duration_minutes });
+track('self_care_content_viewed', { content_type });
+
+// Conversion Events
+track('upgrade_to_premium', { plan: 'monthly' | 'annual', price });
+track('subscription_canceled', { reason });
+track('subscription_reactivated');
+
+// Retention Events
+track('returned_after_7_days');
+track('returned_after_30_days');
+track('long_term_user', { days_since_signup: 90 });
+```
+
+**User Properties (Traits):**
+```javascript
+identify(userId, {
+  name: 'Sarah Johnson',
+  email: 'sarah@example.com',
+  caregiving_condition: 'dementia',
+  stress_level: 8,
+  subscription_tier: 'premium',
+  signup_date: '2025-01-15',
+  lifetime_value: 180,
+  peer_group_id: 'group_123'
+});
+```
+
+### Dashboard & Reporting Needs
+
+**Executive Dashboard (Weekly Review):**
+- **North Star Metric:** Weekly Active Users (WAU)
+- **Growth Metrics:** New signups, activation rate, conversion rate
+- **Engagement Metrics:** AI conversations, video meetings attended
+- **Revenue Metrics:** MRR, churn rate, LTV:CAC
+- **Health Metrics:** NPS, app rating, critical bugs
+
+**Product Manager Dashboard (Daily):**
+- Feature adoption rates (AI chat, peer groups, self-care)
+- User engagement cohorts (power users, at-risk users, dormant users)
+- Conversion funnel performance (signup → assessment → first value)
+- Feature A/B test results
+
+**Engineering Dashboard (Real-time):**
+- System uptime and error rates
+- API response times (p50, p95, p99)
+- Database query performance
+- Third-party service status (OpenAI, Stripe)
+
+**Customer Success Dashboard (Weekly):**
+- High-value user health scores
+- Users at risk of churn (declining engagement)
+- Support ticket volume and resolution time
+- User satisfaction surveys (CSAT, NPS)
+
+### A/B Testing Capabilities
+
+**Testing Framework:**
+- **Tool:** PostHog Feature Flags or GrowthBook
+- **Methodology:** Randomized controlled trials (RCT)
+- **Statistical Significance:** 95% confidence level, minimum detectable effect: 5%
+- **Sample Size:** Minimum 1,000 users per variant for reliable results
+
+**Priority A/B Tests (Post-MVP):**
+
+1. **Onboarding Flow Optimization:**
+   - Test A: 5-screen assessment vs. Test B: 3-screen condensed
+   - Metric: Assessment completion rate, time to first AI conversation
+
+2. **AI Companion Personality:**
+   - Test A: Warm/empathetic tone vs. Test B: Practical/solution-focused
+   - Metric: AI engagement rate, user satisfaction
+
+3. **Peer Group Size:**
+   - Test A: 4-6 members vs. Test B: 6-8 members
+   - Metric: Meeting attendance, group chat activity
+
+4. **Pricing Tiers:**
+   - Test A: $9/month vs. Test B: $14/month vs. Test C: $19/month
+   - Metric: Conversion rate, LTV
+
+5. **Notification Timing:**
+   - Test A: Morning check-in (8am) vs. Test B: Evening (8pm)
+   - Metric: AI conversation initiation rate
+
+**Experiment Documentation:**
+- Hypothesis clearly stated
+- Success metrics defined upfront
+- Statistical power analysis (sample size calculation)
+- Post-experiment analysis and learnings doc
+
+### User Behavior Analysis Tools
+
+**Funnel Analysis:**
+- Signup → Assessment → AI Chat → Peer Match → First Meeting
+- Identify drop-off points and optimize
+
+**Cohort Analysis:**
+- Retention by signup date cohort
+- Feature adoption by user segment (e.g., dementia caregivers vs. mobility caregivers)
+- LTV by acquisition channel
+
+**Session Replay (Privacy-Respectful):**
+- Observe user struggles (e.g., can't find feature)
+- Identify UI bugs and confusion points
+- Only track consented users, mask PII
+
+**Heatmaps & Click Tracking:**
+- Identify most/least engaged UI elements
+- Optimize button placement and CTA visibility
+
+---
+
+## 9. Implementation Plan
+
+**Development Phases:**
+
+### Phase 1: MVP Development (Months 1-6)
+
+**Objective:** Launch core product with essential features to validate product-market fit
+
+**Month 1-2: Foundation & Core Infrastructure**
+
+*Sprint 1-4 Deliverables:*
+- ✅ Next.js 15 app architecture setup (leveraging existing starter kit)
+- ✅ Database schema implementation (PostgreSQL via Neon)
+- ✅ Better Auth v1.2.8 integration (Google OAuth)
+- ✅ User profile & assessment system (5-screen onboarding)
+- ✅ Basic dashboard UI with Tailwind CSS
+- ✅ DevOps: CI/CD pipeline (GitHub Actions → Vercel)
+
+*Team Requirements:*
+- 1 Full-stack Engineer (lead)
+- 1 Frontend Developer
+- 1 UX/UI Designer
+- 1 Product Manager (you)
+
+**Month 3-4: AI & Matching Systems**
+
+*Sprint 5-8 Deliverables:*
+- ✅ OpenAI GPT-4 integration for AI companion
+- ✅ Conversation memory system (store last 30 days context)
+- ✅ Peer matching algorithm (situation + personality matching)
+- ✅ Group formation logic (4-8 members)
+- ✅ AI chat interface with real-time responses
+- ✅ Crisis detection keywords and escalation logic
+- ✅ Basic chat message system (text only)
+
+*Additional Team:*
+- +1 AI/ML Engineer (contractor or full-time)
+- Continue with existing team
+
+**Month 5-6: Communication & Launch Prep**
+
+*Sprint 9-12 Deliverables:*
+- ✅ Peer group video meetings (WebRTC or Zoom SDK integration)
+- ✅ Asynchronous group chat (real-time via WebSockets)
+- ✅ Push notification system (Firebase Cloud Messaging)
+- ✅ Payment integration (Stripe via Polar.sh)
+- ✅ Analytics implementation (PostHog)
+- ✅ Beta testing with 50-100 users
+- ✅ Bug fixes and performance optimization
+- ✅ Launch marketing materials (landing page, social posts)
+
+*Team Additions:*
+- +1 QA Engineer (contractor for testing sprint)
+- +1 Community Manager (contractor, 20 hrs/week)
+
+**MVP Launch Criteria (End of Month 6):**
+- [ ] 90% of core user stories complete
+- [ ] <50 P1/P2 bugs remaining
+- [ ] System uptime >99% during beta
+- [ ] 50+ beta users actively engaged (30% retention)
+- [ ] NPS >30 from beta users
+- [ ] Load tested to 1,000 concurrent users
+
+---
+
+### Phase 2: Growth & Iteration (Months 7-12)
+
+**Objective:** Scale to 10,000 users, optimize retention, add premium features
+
+**Month 7-8: Retention & Self-Care**
+
+*Sprint 13-16 Deliverables:*
+- ✅ Self-care module (personalized plans, wellness challenges)
+- ✅ Resource library (curated caregiving content)
+- ✅ Improved onboarding (based on beta feedback)
+- ✅ Email marketing automation (onboarding drip, re-engagement)
+- ✅ User retention dashboard (identify at-risk users)
+- ✅ Win-back campaigns for dormant users
+
+**Month 9-10: Premium Features & Enterprise**
+
+*Sprint 17-20 Deliverables:*
+- ✅ Advanced AI features:
+  - Voice calls with AI companion
+  - Photo upload and analysis
+  - Weekly insights report generation
+- ✅ Corporate wellness portal (admin dashboard for employers)
+- ✅ White-label branding options (future revenue stream)
+- ✅ Healthcare provider referral program
+- ✅ API for corporate integrations
+
+**Month 11-12: Optimization & Scale**
+
+*Sprint 21-24 Deliverables:*
+- ✅ A/B testing framework implementation
+- ✅ Performance optimization (API response times, database queries)
+- ✅ Mobile app development (React Native)
+- ✅ Localization support (prepare for international expansion)
+- ✅ Advanced analytics and cohort analysis
+- ✅ Security audit and penetration testing
+
+**Phase 2 Success Criteria (End of Month 12):**
+- [ ] 10,000 active users
+- [ ] 40% reduction in loneliness scores (validated survey)
+- [ ] <5% monthly churn rate
+- [ ] $50K MRR
+- [ ] NPS >50
+- [ ] 3 corporate wellness programs signed
+
+---
+
+### Phase 3: Expansion & Scale (Months 13-18)
+
+**Objective:** Reach 25,000 users, expand features, optimize business model
+
+**Month 13-15: Advanced Features**
+
+*Deliverables:*
+- Calendar integration (Google Calendar, Outlook)
+- Medication reminders and tracking
+- Local services directory (respite care, adult day programs)
+- Enhanced video features (breakout rooms, recording transcription)
+- Community forums (beyond peer groups, topic-based)
+
+**Month 16-18: Healthcare Partnerships**
+
+*Deliverables:*
+- Healthcare provider integration (discharge planning pilot)
+- Care coordination features (share updates with providers)
+- HIPAA-compliant tier (separate infrastructure, optional)
+- Insurance partnership exploration (reimbursement models)
+- Clinical outcomes tracking (for partnerships)
+
+**Phase 3 Success Criteria (End of Month 18):**
+- [ ] 25,000 active users
+- [ ] $150K MRR ($1.8M ARR)
+- [ ] 5 healthcare partnerships
+- [ ] 10 corporate wellness programs
+- [ ] Mobile app (iOS + Android)
+- [ ] NPS >60
+
+---
+
+**Resource Allocation:**
+
+### Team Structure & Roles
+
+**Core Team (By Phase):**
+
+| Role | MVP (Mo 1-6) | Phase 2 (Mo 7-12) | Phase 3 (Mo 13-18) |
+|------|--------------|-------------------|-------------------|
+| Product Manager | 1 FT | 1 FT | 1 FT + 1 APM |
+| Full-stack Engineers | 2 FT | 3 FT | 4 FT |
+| Frontend Developer | 1 FT | 2 FT | 2 FT |
+| AI/ML Engineer | 1 FT | 1 FT | 2 FT |
+| UX/UI Designer | 1 FT | 1 FT | 2 FT |
+| Community Manager | 0.5 FT | 1 FT | 2 FT |
+| QA Engineer | Contractor | 1 FT | 1 FT |
+| DevOps Engineer | Shared | 1 FT | 1 FT |
+| Marketing Lead | Contractor | 1 FT | 1 FT + 2 Specialists |
+| Customer Success | - | 0.5 FT | 2 FT |
+| **Total Team Size** | **6.5 FTE** | **11.5 FTE** | **18 FTE** |
+
+### Skill Requirements
+
+**Must-Have Skills:**
+- **Product Manager:** Healthcare/mental health domain knowledge, empathy for caregiver audience
+- **AI Engineer:** OpenAI API, LLM fine-tuning, prompt engineering, conversation design
+- **Full-stack:** Next.js 15, React, Node.js, PostgreSQL, real-time systems (WebSockets)
+- **Community Manager:** Moderation experience, crisis intervention training (or willingness to train)
+- **UX Designer:** Accessibility expertise, experience designing for emotionally sensitive contexts
+
+**Nice-to-Have Skills:**
+- Healthcare/HIPAA compliance background
+- Video conferencing infrastructure (WebRTC)
+- Caregiver personal experience
+- Mental health/therapy background (for Community Manager)
+
+---
+
+**Timeline & Milestones:**
+
+### Gantt Chart Overview
+
+```
+Month  │ 1  │ 2  │ 3  │ 4  │ 5  │ 6  │ 7  │ 8  │ 9  │ 10 │ 11 │ 12 │ 13-18
+───────┼────┼────┼────┼────┼────┼────┼────┼────┼────┼────┼────┼────┼──────
+Setup  │████│    │    │    │    │    │    │    │    │    │    │    │
+Auth   │████│████│    │    │    │    │    │    │    │    │    │    │
+Profile│████│████│    │    │    │    │    │    │    │    │    │    │
+AI Chat│    │    │████│████│    │    │    │    │    │    │    │    │
+Matching│   │    │████│████│    │    │    │    │    │    │    │    │
+Video  │    │    │    │    │████│████│    │    │    │    │    │    │
+Beta   │    │    │    │    │    │████│    │    │    │    │    │    │
+Launch │    │    │    │    │    │    │████│    │    │    │    │    │
+Self-Care│  │    │    │    │    │    │    │████│    │    │    │    │
+Premium│    │    │    │    │    │    │    │    │████│████│    │    │
+Mobile │    │    │    │    │    │    │    │    │    │    │████│████│
+Scale  │    │    │    │    │    │    │    │    │    │    │    │    │██████
+```
+
+### Critical Path Milestones
+
+| Milestone | Target Date | Success Criteria | Owner |
+|-----------|------------|------------------|-------|
+| **M1: Infrastructure Complete** | End of Month 2 | Auth working, database deployed, dashboard UI | Tech Lead |
+| **M2: AI Chat Live** | End of Month 4 | Users can chat with AI, <2s responses | AI Engineer |
+| **M3: Peer Matching Works** | End of Month 4 | Algorithm matches users, groups formed | PM + AI Engineer |
+| **M4: Video Meetings Functional** | End of Month 5 | 8-person video calls, recordings saved | Full-stack Lead |
+| **M5: Private Beta Launch** | Month 6, Week 1 | 50 beta users invited, onboarded | PM + Marketing |
+| **M6: Public MVP Launch** | Month 7, Week 1 | 500 signups in first week, <50 critical bugs | PM |
+| **M7: 1,000 Users** | End of Month 8 | 1K users, 30% retention, NPS >40 | PM + Marketing |
+| **M8: Premium Features Live** | End of Month 10 | Advanced AI features, 10% conversion to premium | PM + AI Engineer |
+| **M9: Mobile Apps Launched** | End of Month 12 | iOS + Android in app stores, 5K downloads | Mobile Lead |
+| **M10: 10,000 Users** | End of Month 12 | 10K users, $50K MRR, 3 corporate deals | PM + Marketing Lead |
+| **M11: Healthcare Pilot** | Month 15 | 1 hospital partnership live, discharge referrals | PM + BD Lead |
+| **M12: 25,000 Users** | End of Month 18 | 25K users, $150K MRR, profitability path clear | CEO/PM |
+
+---
+
+## 10. Risk Assessment & Mitigation
+
+**Technical Risks:**
+
+### TR1: AI Companion Fails to Provide Value
+
+**Risk Description:** OpenAI API produces generic, unhelpful responses; users feel AI doesn't understand caregiving challenges
+
+**Probability:** Medium (40%)  
+**Impact:** High (Product value hinges on AI quality)  
+**Risk Score:** High
+
+**Mitigation Strategies:**
+1. **Prompt Engineering:** Invest heavily in caregiving-specific system prompts and context
+   - Include persona: "You are an empathetic companion for family caregivers..."
+   - Provide examples of good/bad responses in training
+   - Include caregiving domain knowledge (dementia behaviors, medication management)
+
+2. **Fine-tuning:** Fine-tune GPT-4 on successful caregiver support conversations
+   - Collect high-quality conversations from beta users (with consent)
+   - Fine-tune model on 1,000+ validated support conversations
+   - A/B test base vs. fine-tuned model
+
+3. **Hybrid Approach:** Combine AI with human-curated responses
+   - Pre-written responses for common situations (crisis, first-time struggles)
+   - AI fills in personalization and context
+   - Escalate to human support for complex issues
+
+4. **Continuous Feedback Loop:**
+   - Thumbs up/down on every AI response
+   - Weekly review of low-rated responses
+   - Iterative prompt improvements
+
+**Monitoring:** AI response satisfaction score (target: >85% thumbs up)
+
+---
+
+### TR2: Video Infrastructure Can't Scale
+
+**Risk Description:** Video calls lag, drop, or fail to connect during peak usage; ruins peer group experience
+
+**Probability:** Medium (30%)  
+**Impact:** High (Core feature failure)  
+**Risk Score:** Medium-High
+
+**Mitigation Strategies:**
+1. **Vendor Selection:** Evaluate multiple video solutions
+   - Option A: WebRTC (self-managed, full control)
+   - Option B: Zoom SDK (enterprise-grade, higher cost)
+   - Option C: Daily.co API (middle ground, good dev experience)
+   - **Recommendation:** Start with Daily.co (faster MVP), migrate to self-hosted WebRTC post-PMF
+
+2. **Load Testing:** Stress test video infrastructure pre-launch
+   - Simulate 100 concurrent video rooms (800 participants)
+   - Identify breaking points and bottlenecks
+   - Implement auto-scaling for video servers
+
+3. **Graceful Degradation:**
+   - If video fails, fallback to audio-only automatically
+   - If both fail, fallback to group chat with notification
+   - Clear error messages: "Video temporarily unavailable, audio-only activated"
+
+4. **Predictive Scaling:**
+   - Pre-scale video infrastructure 1 hour before scheduled meetings
+   - Monitor calendar data to anticipate peak usage
+
+**Monitoring:** Video connection success rate (target: >95%), call quality scores
+
+---
+
+### TR3: Database Performance Degrades at Scale
+
+**Risk Description:** Query latency increases as user base grows; impacts app responsiveness
+
+**Probability:** Medium (35%)  
+**Impact:** Medium (Poor UX, but not catastrophic)  
+**Risk Score:** Medium
+
+**Mitigation Strategies:**
+1. **Database Optimization:**
+   - Proper indexing on frequently queried fields (user_id, group_id, created_at)
+   - Query optimization (use EXPLAIN ANALYZE in PostgreSQL)
+   - Connection pooling (PgBouncer)
+
+2. **Caching Layer:**
+   - Redis cache for frequently accessed data (user profiles, group memberships)
+   - Cache invalidation strategy (TTL + event-based)
+   - 95%+ cache hit rate target
+
+3. **Read Replicas:**
+   - Add read replicas when primary CPU >70%
+   - Route read-heavy queries to replicas
+   - Eventual consistency acceptable for most reads
+
+4. **Database Monitoring:**
+   - Real-time query performance dashboard
+   - Slow query log analysis (queries >100ms flagged)
+   - Proactive alerts before users impacted
+
+**Monitoring:** Database query latency (target: <50ms p95), CPU utilization
+
+---
+
+### TR4: Third-Party Service Dependencies (OpenAI, Stripe, Zoom)
+
+**Risk Description:** External service outage or rate limiting breaks core functionality
+
+**Probability:** Low (20%)  
+**Impact:** Very High (Complete feature failure)  
+**Risk Score:** Medium-High
+
+**Mitigation Strategies:**
+1. **Circuit Breaker Pattern:**
+   - Detect repeated failures to third-party service
+   - Temporarily stop calling failed service (prevent cascading failures)
+   - Retry with exponential backoff
+
+2. **Fallback Mechanisms:**
+   - **OpenAI down:** Fallback to pre-written empathetic responses, then retry AI later
+   - **Stripe down:** Queue payment processing, notify user of delay
+   - **Zoom down:** Use backup video provider (Daily.co) or fallback to audio
+
+3. **Rate Limit Management:**
+   - Monitor API usage against quotas
+   - Implement internal rate limiting (don't hit external limits)
+   - Request quota increases proactively as user base grows
+
+4. **Multi-Provider Strategy (Long-term):**
+   - Evaluate alternative AI providers (Anthropic Claude, Cohere)
+   - Build abstraction layer to swap providers if needed
+
+**Monitoring:** Third-party service uptime, API error rates, rate limit proximity
+
+---
+
+**Business Risks:**
+
+### BR1: Poor Product-Market Fit (Users Don't Engage)
+
+**Risk Description:** Users sign up but don't engage; AI companion feels gimmicky, peer groups don't gel
+
+**Probability:** High (50%)  
+**Impact:** Very High (Product fails)  
+**Risk Score:** Critical
+
+**Mitigation Strategies:**
+1. **Intensive User Research (Pre-Launch):**
+   - 50+ interviews with target caregivers
+   - Prototype testing with 20 users before building
+   - Validate assumptions: Do caregivers want AI support? Will they join video calls with strangers?
+
+2. **Beta Program with Rapid Iteration:**
+   - Invite 50-100 beta users from caregiver communities
+   - Weekly feedback sessions (surveys + calls)
+   - Prioritize top pain points and iterate fast
+
+3. **Cohort Retention Analysis:**
+   - Track Week 1, Week 4, Week 12 retention by cohort
+   - If retention <30% at Week 4, pivot features
+   - Identify power users and replicate their experience
+
+4. **Pivot Readiness:**
+   - Budget 2 months for potential pivots
+   - Hypothesis-driven: If X metric doesn't hit Y by Z date, we pivot to…
+   - Examples: Pivot from AI companion to pure peer groups, or vice versa
+
+**Monitoring:** Week 1 retention (target: >60%), NPS (target: >40), engagement metrics
+
+---
+
+### BR2: User Acquisition Cost (CAC) Too High
+
+**Risk Description:** Paid ads/marketing too expensive; CAC >$100 makes unit economics unsustainable
+
+**Probability:** Medium (40%)  
+**Impact:** High (Can't scale profitably)  
+**Risk Score:** Medium-High
+
+**Mitigation Strategies:**
+1. **Organic Growth Focus:**
+   - **Caregiver Communities:** Active presence in Reddit, Facebook groups
+   - **Content Marketing:** SEO-optimized blog posts on caregiving topics
+   - **Word-of-Mouth:** Referral program (give $10 credit, get $10 credit)
+   - Target: 60% organic signups by Month 12
+
+2. **Strategic Paid Channels:**
+   - Start with Facebook/Instagram ads (target: Sandwich Generation, 45-65 age, caregiving interests)
+   - Google Search ads for high-intent keywords ("caregiver support groups," "dementia caregiver help")
+   - Avoid broad targeting; hyper-focus on caregivers
+
+3. **Partnership Distribution:**
+   - **Healthcare Providers:** Discharge planners refer to SocialLoop
+   - **AARP Partnership:** Co-marketing to their caregiver audience
+   - **Corporate Wellness:** Employers subsidize for employees
+
+4. **CAC Payback Period:**
+   - Target: Recover CAC within 6 months (2x LTV:CAC ratio by Month 12)
+   - If CAC >$75, pause paid ads and focus on organic
+   - Optimize conversion funnel (landing page A/B tests)
+
+**Monitoring:** CAC by channel, organic vs. paid split, LTV:CAC ratio
+
+---
+
+### BR3: Competition from Established Players
+
+**Risk Description:** BetterHelp, Talkspace, or caregiver platforms add AI companions; we lose differentiation
+
+**Probability:** Medium (35%)  
+**Impact:** High (Market share erosion)  
+**Risk Score:** Medium-High
+
+**Mitigation Strategies:**
+1. **First-Mover Advantage:**
+   - Launch fast (6-month MVP timeline)
+   - Build brand as "the caregiver emotional support platform"
+   - Capture early adopters and create switching costs (emotional lock-in to peer groups)
+
+2. **Caregiver Specialization:**
+   - Deep focus on caregiving-specific features (condition-based matching, respite care resources)
+   - Generic mental health apps can't compete on depth
+   - Build caregiver community moat (network effects)
+
+3. **Continuous Innovation:**
+   - Ship new features monthly (stay ahead of copycats)
+   - Leverage user feedback for product roadmap (build what caregivers actually need)
+   - Explore unique features: care coordination, healthcare integrations
+
+4. **Strategic Partnerships:**
+   - Partner with healthcare systems (hard for startups to replicate)
+   - Build corporate wellness moat (enterprise contracts have long sales cycles)
+
+**Monitoring:** Competitor product launches, user churn reasons, market share
+
+---
+
+### BR4: Regulatory/Legal Challenges (HIPAA, Liability)
+
+**Risk Description:** Platform faces legal issues due to mental health/crisis situations; HIPAA compliance required
+
+**Probability:** Low (15%)  
+**Impact:** Very High (Legal liability, product shutdown)  
+**Risk Score:** Medium
+
+**Mitigation Strategies:**
+1. **Clear Disclaimers:**
+   - "SocialLoop is for emotional support, not therapy or medical advice"
+   - "If you're in crisis, contact 988 Suicide & Crisis Lifeline"
+   - Disclaimers visible throughout app (chat interface, group meetings)
+
+2. **Crisis Escalation Protocol:**
+   - AI detects crisis keywords (self-harm, suicide ideation, abuse)
+   - Immediately surfaces crisis resources (988 hotline, local emergency services)
+   - Notify on-call Community Manager for follow-up
+   - Log all crisis interventions (for safety audit trail)
+
+3. **Legal Review:**
+   - Terms of Service and Privacy Policy reviewed by healthcare attorney
+   - Liability insurance (Errors & Omissions, Cyber Liability)
+   - User consent flows for recording, data sharing
+
+4. **HIPAA Strategy:**
+   - **MVP:** Not HIPAA-compliant (explicitly stated to users)
+   - **Phase 3:** Build optional HIPAA-compliant tier for healthcare partnerships
+   - Separate infrastructure, BAAs with vendors
+
+**Monitoring:** Crisis escalations per month, legal complaints, compliance audits
+
+---
+
+### BR5: Founder/Team Burnout
+
+**Risk Description:** Building for emotionally heavy audience; team experiences vicarious trauma, burnout
+
+**Probability:** Medium (30%)  
+**Impact:** High (Key team members leave, product quality suffers)  
+**Risk Score:** Medium
+
+**Mitigation Strategies:**
+1. **Team Mental Health Support:**
+   - Monthly stipend for therapy/counseling ($100/employee)
+   - Unlimited PTO policy (with minimum 15 days/year enforced)
+   - Quarterly team off-sites (non-work bonding)
+
+2. **Community Manager Support:**
+   - Crisis intervention training (how to handle heavy conversations)
+   - Weekly debriefs with mental health professional (contractor)
+   - Rotate on-call duties (no one person always handles crises)
+
+3. **Healthy Work Culture:**
+   - No expectation to respond after hours (unless on-call)
+   - Encourage "no-meeting Fridays" for deep work
+   - Celebrate wins (user success stories, milestones)
+
+4. **Mission Reminder:**
+   - Regularly share user testimonials (positive impact stories)
+   - Remind team of "why": We're helping 53 million caregivers feel less alone
+
+**Monitoring:** Employee satisfaction surveys, turnover rate, mental health check-ins
+
+---
+
+## Quality Checklist
+
+Before finalizing PRD, ensure:
+
+✅ **Problem is clearly defined with evidence**
+- 53 million family caregivers face isolation, burnout (Section 2)
+- Reddit, Facebook, YouTube communities show strong demand
+- Pain score: 9/10 (severe, frequent, intense)
+
+✅ **Solution aligns with user needs and business goals**
+- AI companion + peer matching addresses emotional isolation
+- $9-19/month pricing validated by market research
+- Path to $1M-$10M ARR through individual + enterprise sales
+
+✅ **Requirements are specific and measurable**
+- 30+ detailed user stories with acceptance criteria (Section 3)
+- All features prioritized via MoSCoW (Section 4)
+- Success metrics defined (Section 8): 40% loneliness reduction, <5% churn
+
+✅ **Acceptance criteria are testable**
+- Every user story includes measurable outcomes
+- Example: "AI companion responds in <2 seconds" (testable)
+- "Matching algorithm creates groups within 48 hours" (testable)
+
+✅ **Technical feasibility is validated**
+- Leverages existing Next.js starter kit (proven tech stack)
+- OpenAI API well-documented and reliable
+- 6-month MVP timeline realistic with 6.5 FTE team
+
+✅ **Success metrics are defined and trackable**
+- KPIs across acquisition, engagement, retention, revenue (Section 8)
+- PostHog analytics implementation planned
+- Dashboard requirements specified
+
+✅ **Risks are identified with mitigation plans**
+- 9 critical risks documented (Section 10)
+- Mitigation strategies for each with monitoring
+- Risk scores prioritize attention
+
+✅ **Stakeholder alignment is confirmed**
+- **Target Users:** Sandwich Generation caregivers (validated demand)
+- **Business Stakeholders:** Clear path to profitability ($150K MRR by Month 18)
+- **Technical Team:** Feasible with existing tools and reasonable timeline
+- **Investors:** Strong market opportunity ($1.7B by 2032), clear differentiation
+
+---
+
+## Next Steps (Immediate Actions)
+
+1. **Week 1-2: Team Formation**
+   - Hire Full-stack Lead Engineer (start recruiting now)
+   - Engage AI/ML Engineer (contractor or full-time)
+   - Onboard UX/UI Designer
+
+2. **Week 3-4: User Research Sprint**
+   - Conduct 20 caregiver interviews (validate assumptions)
+   - Test onboarding assessment prototype (paper or Figma)
+   - Refine user personas based on learnings
+
+3. **Week 5-6: Technical Setup**
+   - Clone Next.js starter kit, customize for SocialLoop
+   - Set up development, staging, production environments
+   - Implement database schema (Section 5)
+
+4. **Month 2: Begin Sprint 1**
+   - Authentication + user profiles
+   - Assessment quiz implementation
+   - Dashboard UI (home screen)
+
+5. **Ongoing: Market Validation**
+   - Build waitlist landing page (capture emails)
+   - Engage with caregiver communities (Reddit, Facebook)
+   - Pre-sell beta access ($49 for 3 months, validate pricing)
+
+---
+
+**This PRD is a living document.** Update quarterly or as major pivots occur. Share with all stakeholders and use as the source of truth for product decisions.
+
+**Document Owner:** [Your Name], Product Manager
+**Last Updated:** January 2025  
+**Next Review:** April 2025
